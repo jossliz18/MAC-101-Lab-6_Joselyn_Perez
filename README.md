@@ -2,7 +2,7 @@
 
 # Lab 6 File write and read
 
-# Lab File Objective: 
+## Lab File Objective: ##
 - Practice reading and writing data files.
 - Apply loops, arrays and conditionals to handle file data.
 
